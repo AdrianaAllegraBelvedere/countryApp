@@ -43,7 +43,9 @@
             "scripts": [
               "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
             ],
-            "prerender": false            
+            "prerender": false,
+            "baseHref": "/countryApp/",
+            "deployUrl": "/countryApp/"       
           },
           "configurations": {
             "production": {
